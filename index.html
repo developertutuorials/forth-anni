@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy 4th Anniversary Meri Wifey ❤️</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(
+          135deg,
+          #fff5f7 0%,
+          #ffe4e6 50%,
+          #ffcccb 100%
+        );
+        color: #444;
+        text-align: center;
+        overflow-x: hidden;
+        min-height: 100vh;
+      }
+
+      .container {
+        position: relative;
+        padding: 20px;
+        min-height: 100vh;
+      }
+
+      /* Animated Hearts Background */
+      .hearts-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .heart {
+        position: absolute;
+        width: 20px;
+        height: 18px;
+        color: #e91e63;
+        animation: float 6s ease-in-out infinite;
+        opacity: 0.7;
+        font-size: 20px;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(100vh) rotate(0deg);
+          opacity: 0;
+        }
+        10% {
+          opacity: 1;
+        }
+        90% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-100px) rotate(360deg);
+          opacity: 0;
+        }
+      }
+
+      .section {
+        margin: 80px 0;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero-content {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .title {
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        color: #e91e63;
+        margin-bottom: 20px;
+        font-weight: 700;
+        text-shadow: 0 2px 10px rgba(233, 30, 99, 0.3);
+      }
+
+      .subtitle {
+        font-size: clamp(1.5rem, 4vw, 2.5rem);
+        margin-bottom: 30px;
+        color: #d81b60;
+        font-weight: 600;
+      }
+
+      .text {
+        max-width: 600px;
+        margin: 0 auto 30px;
+        line-height: 1.8;
+        font-size: 1.1rem;
+        padding: 0 20px;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      .card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(233, 30, 99, 0.2);
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border: 1px solid rgba(233, 30, 99, 0.1);
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+      }
+
+      .image-container {
+        overflow: hidden;
+        border-radius: 15px;
+        margin-bottom: 15px;
+      }
+
+      .img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+        display: block;
+      }
+
+      .card:hover .img {
+        transform: scale(1.05);
+      }
+
+      .card-text {
+        font-weight: 500;
+        color: #e91e63;
+        margin: 0;
+        font-size: 1rem;
+      }
+
+      .jar-container {
+        max-width: 500px;
+        margin: 0 auto;
+      }
+
+      .button {
+        background: linear-gradient(45deg, #ec407a, #e91e63);
+        color: #fff;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-block;
+        box-shadow: 0 6px 20px rgba(233, 30, 99, 0.3);
+        margin: 10px;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      .jar-button {
+        font-size: 1.1rem;
+        padding: 15px 30px;
+        background: linear-gradient(45deg, #ec407a, #e91e63);
+        box-shadow: 0 8px 25px rgba(233, 30, 99, 0.3);
+      }
+
+      .note-container {
+        transition: opacity 0.5s ease;
+        margin-top: 30px;
+      }
+
+      .note-bubble {
+        background: linear-gradient(135deg, #fff, #ffe4e6);
+        padding: 25px 30px;
+        border-radius: 25px;
+        font-size: 1.3rem;
+        font-style: italic;
+        color: #d81b60;
+        box-shadow: 0 10px 30px rgba(233, 30, 99, 0.2);
+        border: 2px solid rgba(233, 30, 99, 0.2);
+        margin-bottom: 20px;
+        line-height: 1.4;
+        position: relative;
+        max-width: 90vw;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .close-button {
+        background: linear-gradient(45deg, #ff6b9d, #ff8fab);
+        font-size: 0.9rem;
+        padding: 8px 20px;
+      }
+
+      .music-container {
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .music-button {
+        font-size: 1.2rem;
+        padding: 15px 40px;
+        background: linear-gradient(45deg, #4a90e2, #357abd);
+        box-shadow: 0 8px 25px rgba(74, 144, 226, 0.3);
+        margin-bottom: 15px;
+      }
+
+      .music-text {
+        color: #666;
+        font-size: 1rem;
+        margin: 0;
+      }
+
+      .final-message {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .heart-container {
+        margin-top: 30px;
+      }
+
+      .big-heart {
+        font-size: 4rem;
+        animation: pulse 2s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.1);
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .container {
+          padding: 10px;
+        }
+
+        .section {
+          margin: 60px 0;
+        }
+      }
+
+      /* Hide audio controls */
+      audio {
+        display: none;
+      }
+      /* ===========================
+   SWIPER CONTAINER
+=========================== */
+
+      .mySwiper {
+        width: 88%;
+        max-width: 380px;
+        margin: 50px auto;
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(50px);
+
+        transition: all 0.8s ease;
+
+        overflow: hidden;
+        border-radius: 25px;
+      }
+
+      .mySwiper.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      /* ===========================
+   SLIDES
+=========================== */
+
+      .swiper-slide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* ===========================
+   IMAGES
+=========================== */
+
+      .swiper-slide img {
+        width: 100%;
+        height: 650px;
+
+        object-fit: cover;
+
+        border-radius: 25px;
+
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+      }
+
+      /* ===========================
+   TABLET
+=========================== */
+
+      @media (max-width: 768px) {
+        .mySwiper {
+          width: 82%;
+          max-width: 320px;
+        }
+
+        .swiper-slide img {
+          height: 520px;
+        }
+      }
+
+      /* ===========================
+   MOBILE
+=========================== */
+
+      @media (max-width: 480px) {
+        .mySwiper {
+          width: 80%;
+          max-width: 280px;
+        }
+
+        .swiper-slide img {
+          height: 470px;
+        }
+      }
+      .cursor-heart {
+        position: fixed;
+
+        pointer-events: none;
+
+        font-size: 18px;
+
+        transform: translate(-50%, -50%);
+
+        animation: heartFloat 1.2s linear forwards;
+
+        z-index: 9999;
+      }
+
+      @keyframes heartFloat {
+        0% {
+          opacity: 1;
+          transform: translate(-50%, -50%) scale(1);
+        }
+
+        100% {
+          opacity: 0;
+          transform: translate(-50%, -120px) scale(2);
+        }
+      }
+      /* Button */
+
+      .letter-btn{
+
+    padding:15px 35px;
+
+    font-size:20px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff4f81;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.letter-btn:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+/* Letter */
+
+.letter-box{
+
+    width:90%;
+    max-width:700px;
+
+    margin:40px auto;
+
+    background:#fffaf5;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    display:none;
+
+    transform:translateY(60px);
+
+    opacity:0;
+
+    transition:all .8s ease;
+
+}
+
+.letter-box.show{
+
+    display:block;
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+#typingText{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:30px;
+
+    line-height:1.8;
+
+    color:#d63384;
+
+    white-space:pre-wrap;
+
+}
+
+.big-heart{
+
+    display:block;
+
+    text-align:center;
+
+    font-size:65px;
+
+    margin-top:25px;
+
+    animation:beat .9s infinite;
+
+}
+
+@keyframes beat{
+
+    50%{
+
+        transform:scale(1.2);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+#typingText{
+
+font-size:24px;
+
+}
+
+}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Animated Hearts -->
+      <div class="hearts-container" id="heartsContainer"></div>
+
+      <!-- HERO -->
+      <section class="section">
+        <div class="hero-content">
+          <h1 class="title">Hey, Bubu ❤️</h1>
+          <p class="text">
+            Teri shirat saaf sise ki tarha... ✨
+
+Mere daman me dag hazaro h... 🍂
+
+Tu nayab kisi patthar ki tarha... 💎
+
+Mera uthna baithna bazaro me... 🌙
+
+Maine khoya h apni har pyari chij ko... 🥀
+
+Mai apni kismat phir bhi aazmaunga... 🤍
+
+Iss zammen par koi khash hai nhi mera... 🌍
+
+Tu Qubool kre toh mai apne gawaho ko asman se bulaunga... ☁️✨🤍
+
+— Forever Yours ❤️
+          </p>
+          <button class="button" onclick="scrollToGallery()">
+            Begin Our Journey ↓
+          </button>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="gallery" class="section">
+        <h2 class="subtitle">Captured Moments</h2>
+        <div class="gallery">
+          <div class="card">
+            <div class="image-container">
+              <img
+                class="img"
+                src="img1.jpeg"
+                alt="First Spark"
+                loading="lazy"
+              />
+            </div>
+            <p class="card-text">The First Spark</p>
+          </div>
+          <div class="card">
+            <div class="image-container">
+              <img
+                class="img"
+                src="img2.jpeg"
+                alt="Us Together"
+                loading="lazy"
+              />
+            </div>
+            <p class="card-text">Us Together</p>
+          </div>
+          <div class="card">
+            <div class="image-container">
+              <img
+                class="img"
+                src="img3.jpeg"
+                alt="Endless Smiles"
+                loading="lazy"
+              />
+            </div>
+            <p class="card-text">Endless Smiles</p>
+          </div>
+          <div class="card">
+            <div class="image-container">
+              <img
+                class="img"
+                src="img4.jpeg"
+                alt="Endless Smiles"
+                loading="lazy"
+              />
+            </div>
+            <p class="card-text">My Safe Place ❤️</p>
+          </div>
+          <div class="card">
+            <div class="image-container">
+              <img
+                class="img"
+                src="img5.jpeg"
+                alt="Endless Smiles"
+                loading="lazy"
+              />
+            </div>
+            <p class="card-text">Love Inked ❤️</p>
+          </div>
+          <div class="card">
+            <div class="image-container">
+              <img
+                class="img"
+                src="img6.jpeg"
+                alt="Endless Smiles"
+                loading="lazy"
+              />
+            </div>
+            <p class="card-text">One Soul ✨</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- JAR OF LOVE -->
+      <section class="section">
+        <h2 class="subtitle">Jar of Love 💖</h2>
+        <div class="jar-container">
+          <button class="jar-button button" onclick="revealNote()">
+            🫙 Tap to Reveal Love Note
+          </button>
+          <div id="noteContainer" class="note-container" style="opacity: 0">
+            <div id="noteBubble" class="note-bubble"></div>
+            <button class="close-button button" onclick="revealNote()">
+              ✨ Another One
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MUSIC -->
+      <section class="section">
+        <h2 class="subtitle">Our Happy Soundtrack 🎵</h2>
+        <div class="music-container">
+          <button
+            id="musicBtn"
+            class="music-button button"
+            onclick="toggleMusic()"
+          >
+            ▶️ Play Music
+          </button>
+          <p class="music-text">
+            Our special song that makes every moment magical ✨
+          </p>
+        </div>
+        <audio id="music" loop preload="auto">
+          <source
+            src="Tu Chahiye Bajrangi Bhaijaan 128 Kbps.mp3"
+            type="audio/wav"
+          />
+          Your browser does not support the audio element.
+        </audio>
+      </section>
+      <section class="section">
+        <h2 class="subtitle">Our Beautiful Memories ❤️</h2>
+        <div id="memoryText" class="memory-text">
+          <p>
+            ❤️ Every picture tells a story, every smile holds a memory, and
+            every moment with you is my favorite.
+          </p>
+
+          <p>
+            🎵 Press <b>Play Music</b> to begin our beautiful journey together.
+          </p>
+        </div>
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="fig1.jpeg" />
+            </div>
+
+            <div class="swiper-slide">
+              <img src="fig2.jpeg" />
+            </div>
+
+            <div class="swiper-slide">
+              <img src="fig3.jpeg" />
+            </div>
+
+            <div class="swiper-slide">
+              <img src="fig4.jpeg" />
+            </div>
+          
+
+            <div class="swiper-slide">
+              <img src="fig5.jpeg" />
+            </div>
+
+            <div class="swiper-slide">
+              <img src="fig6.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig7.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig8.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig9.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig10.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig11.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig12.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig13.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig14.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig15.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig16.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig17.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig18.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig19.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig20.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig21.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig22.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig23.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig24.jpeg" />
+            </div>
+            <div class="swiper-slide">
+              <img src="fig25.jpeg" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL MESSAGE -->
+    <section class="section">
+
+    <h2 class="subtitle">For You 💌</h2>
+
+    <button id="letterBtn" class="letter-btn">
+        💌 Open My Letter
+    </button>
+
+    <div id="letterBox" class="letter-box">
+
+        <p id="typingText"></p>
+
+        <div class="heart-container">
+            <span class="big-heart">❤️</span>
+        </div>
+
+    </div>
+
+</section>
+
+      <!-- LOVE LETTER POPUP -->
+
+      <!-- <div id="letterPopup" class="popup">
+        <div class="popup-content">
+          <span class="close">&times;</span>
+
+          <h2>❤️ My Love ❤️</h2>
+
+          <p id="typingText"></p>
+
+          <div class="heart">❤️</div>
+        </div>
+      </div>
+    </div> -->
+
+    <script>
+      // Love Notes
+    const loveNotes = [
+  "❤️ Teri muskaan meri har subah ka sabse khoobsurat ehsaas hai.",
+  "🌹 Tu saath ho toh har lamha ek nayi kahani ban jaata hai.",
+  "💕 Mohabbat ka matlab agar koi hai... toh woh sirf tum ho.",
+  "✨ Rab se sirf ek hi dua hai... har janam me tum meri hi rehna.",
+  "🥹 Tere bina adhura tha... tere saath hi meri duniya poori hui.",
+  "💖 Tere naam se shuru hoti hai meri har khushi ki wajah.",
+  "🌸 Har dhadkan bas itna kehti hai... 'I Love You'.",
+  "🤍 Tujhse milkar hi samjha... sukoon kaisa hota hai.",
+  "💍 Zindagi ki sabse khoobsurat choice... tum ho.",
+  "🌙 Chaand bhi sharma jaye, itni haseen meri jaan hai.",
+  "💞 Tere saath guzra har pal meri zindagi ka sabse keemti hissa hai.",
+  "🌺 Mohabbat aaj bhi utni hi hai... jitni pehli baar tumhe dekhkar hui thi.",
+  "✨ Bas itni si khwahish hai... har subah teri aur har shaam tere saath ho.",
+  "❤️ Teri baahon me hi meri duniya simat jaati hai.",
+  "🥰 Happy Anniversary Meri Bubu Meri Sona Meri Cute si Wifey",
+  "❤️ I love You so so much meri panda."
+];
+
+      let playing = false;
+      let audio = null;
+
+      // Create floating hearts
+      function createHearts() {
+        const container = document.getElementById("heartsContainer");
+        for (let i = 0; i < 20; i++) {
+          const heart = document.createElement("div");
+          heart.className = "heart";
+          heart.innerHTML = "💕";
+          heart.style.left = Math.random() * 100 + "%";
+          heart.style.animationDelay = i * 0.1 + "s";
+          heart.style.animationDuration = Math.random() * 3 + 4 + "s";
+          container.appendChild(heart);
+        }
+      }
+
+      function scrollToGallery() {
+        document
+          .getElementById("gallery")
+          .scrollIntoView({ behavior: "smooth" });
+      }
+
+      function revealNote() {
+        const randomNote =
+          loveNotes[Math.floor(Math.random() * loveNotes.length)];
+        document.getElementById("noteBubble").textContent = `"${randomNote}"`;
+        document.getElementById("noteContainer").style.opacity = "1";
+      }
+
+      function toggleMusic() {
+        const btn = document.getElementById("musicBtn");
+
+        if (playing) {
+          audio.pause();
+
+          swiper.autoplay.stop();
+
+          btn.innerHTML = "▶️ Play Music";
+
+          playing = false;
+        } else {
+          audio.play();
+
+          document.querySelector(".mySwiper").classList.add("show");
+
+          swiper.autoplay.start();
+
+          btn.innerHTML = "⏸️ Pause Music";
+
+          playing = true;
+        }
+      }
+
+      // Initialize
+      window.addEventListener("load", () => {
+        createHearts();
+        audio = document.getElementById("music");
+      });
+
+      // PWA-like behavior
+      let deferredPrompt;
+      window.addEventListener("beforeinstallprompt", (e) => {
+        deferredPrompt = e;
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      const swiper = new Swiper(".mySwiper", {
+        loop: true,
+
+        autoplay: false,
+
+        speed: 1200,
+
+        effect: "coverflow",
+
+        centeredSlides: true,
+
+        coverflowEffect: {
+          rotate: 0,
+          stretch: 0,
+          depth: 250,
+          modifier: 1.5,
+          slideShadows: false,
+        },
+      });
+    </script>
+    <script>
+     const btn = document.getElementById("letterBtn");
+const box = document.getElementById("letterBox");
+const text = document.getElementById("typingText");
+
+const message = `My Dearest Wife ❤️,
+
+Happy 4th Anniversary!
+
+I Love you so so much meri pyari wifey meri sona meri sabkuch
+tum mere liye meri puri duniya ho bubu mante h tumko kabhi kabhi 
+apne harkato se bahut gussa dila dete h ya childish behve krte h pr 
+sach yeh bubu ki tumhare saath hum kafi open feel krte h pta nhi kya ho jata 
+h meko but kafi sukoon milta h 
+
+and sorry bubu mere karan kabhi tumko jada gussa aata h toh but yr 
+abb jaise bhi h hai toh tumahre hi na aur promise hardam tumhare hi rahenge
+kabhi tumko chor kr nhi jayege tum bhi mt jana bubu kabhi meko kabhi chor ke 
+humesa shirf meri anchal bn kr rehna h aur kabhi meko akela mt chorna meko
+
+and I promise humlog jldi se shadi krnege aur puri zindagi saath bitayenge 
+
+Thank you for always being with me.
+
+I Love You Forever ❤️`;
+
+let i = 0;
+
+btn.addEventListener("click",()=>{
+
+    btn.style.display="none";
+
+    box.style.display="block";
+
+    setTimeout(()=>{
+
+        box.classList.add("show");
+
+    },50);
+
+    typeWriter();
+
+});
+
+function typeWriter(){
+
+    if(i<message.length){
+
+        text.innerHTML+=message.charAt(i);
+
+        i++;
+
+        setTimeout(typeWriter,40);
+
+    }
+
+}
+    </script>
+  </body>
+</html>
